@@ -49,6 +49,9 @@ This is my personal portfolio website, developed using HTML, CSS, and JavaScript
 - Using localStorage for theme preferences
 - Deploying a website using GitHub Pages
 - Improving website accessibility
+- ## Screenshot
+
+![My Portfolio](images/portfolio.png)
 
 ## Author
 **Meenakshi M**
