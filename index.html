@@ -3,55 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meenakshi's Portfolio</title>
+    <meta name="description" content="Meenakshi's personal portfolio showcasing web development skills, projects and contact information.">
+    <title>Meenakshi | Personal Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1>Meenakshi</h1>
-        <button class="menu-btn" id="menu-btn"
-            aria-label="Toggle navigation"
-            aria-expanded="false">
-            ☰
-        </button>
+        <h1>Meenakshi<span>.</span></h1>
+        <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
         <nav id="nav-menu">
+            <a href="#home" aria-current="page">Home</a>
             <a href="#about">About</a>
+            <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
-            <a href="#github-repos">GitHub Repos</a>
+            <a href="#github-repos">GitHub</a>
             <a href="#contact">Contact</a>
         </nav>
         <button id="theme-toggle">🌙 Dark Mode</button>
     </header>
-    <section id="about">
-        <h2>About Me</h2>
-        <img src="images/profile.png" alt="My Profile">
-        <p>Hello! I am Meenakshi, a BE Computer Science student.</p>
-        <p>I am interested in web development and programming.</p>
-        <p>I enjoy learning new technologies and creating useful projects.</p>
-    </section>
-    <section id="projects">
-        <h2>My Projects</h2>
-        <div class="filter-buttons">
-            <button class="filter-btn active" data-filter="All">All</button>
-            <button class="filter-btn" data-filter="HTML/CSS">HTML/CSS</button>
-            <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
-        </div>
-        <div class="project-container" id="project-container">
-        </div>
-    </section>
-    <section id="github-repos">
-        <h2>My GitHub Repos</h2>
-        <div id="repo-container">
-            <p>Loading...</p>
-        </div>
-    </section>
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Email: meenakshimurali2468@gmail.com</p>
-        <p>GitHub: Meenakshi-123593</p>
-    </section>
+    <main>
+        <section id="home" class="page-section">
+            <div class="home-content">
+                <p class="welcome-text">WELCOME TO MY PORTFOLIO</p>
+                <h2>Hello, I'm <span>Meenakshi</span></h2>
+                <h3>BE Computer Science and Engineering</h3>
+                <p>I am interested in web development and programming. I enjoy learning new technologies and building useful projects.</p>
+                <a href="#projects" class="home-btn">Explore My Work</a>
+                <a href="#contact" class="home-btn secondary-btn">Contact Me</a>
+            </div>
+            <div class="home-image">
+                <img src="images/profile.png" alt="Meenakshi's profile photo">
+            </div>
+        </section>
+        <section id="about" class="page-section" hidden>
+            <h2>About Me</h2>
+            <p>Hello! I am Meenakshi, a BE Computer Science student interested in web development and programming.</p>
+            <p>I enjoy exploring new technologies, improving my technical skills and creating projects that solve real-world problems.</p>
+            <p>I am continuously learning and working towards becoming a skilled software developer.</p>
+        </section>
+        <section id="skills" class="page-section" hidden>
+            <h2>My Skills</h2>
+            <div class="skills-container">
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Java</div>
+                <div class="skill-card">Python</div>
+                <div class="skill-card">C</div>
+                <div class="skill-card">MySQL</div>
+                <div class="skill-card">Git & GitHub</div>
+            </div>
+        </section>
+        <section id="projects" class="page-section" hidden>
+            <h2>My Projects</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="All">All</button>
+                <button class="filter-btn" data-filter="HTML/CSS">HTML/CSS</button>
+                <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
+            </div>
+            <div class="project-container" id="project-container"></div>
+        </section>
+        <section id="github-repos" class="page-section" hidden>
+            <h2>My GitHub Repositories</h2>
+            <p>Explore some of my projects on GitHub.</p>
+            <div id="repo-container">
+                <p>Loading...</p>
+            </div>
+            <a href="https://github.com/Meenakshi-123593" target="_blank" rel="noopener noreferrer" class="github-btn">Visit My GitHub</a>
+        </section>
+        <section id="contact" class="page-section" hidden>
+            <h2>Get In Touch</h2>
+            <p>Have a question or want to connect? Send me a message!</p>
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name">
+                    <small class="error-message" id="name-error"></small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email">
+                    <small class="error-message" id="email-error"></small>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea>
+                    <small class="error-message" id="message-error"></small>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+                <p id="form-status" aria-live="polite"></p>
+            </form>
+            <div class="contact-details">
+                <p>Email: meenakshimurali2468@gmail.com</p>
+                <p>GitHub: <a href="https://github.com/Meenakshi-123593" target="_blank" rel="noopener noreferrer">Meenakshi-123593</a></p>
+            </div>
+        </section>
+    </main>
     <footer>
-        <p>© 2026 Meenakshi</p>
+        <p>© 2026 Meenakshi. All Rights Reserved.</p>
     </footer>
     <script src="script.js"></script>
 </body>
