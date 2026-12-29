@@ -1,107 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Meenakshi's personal portfolio showcasing web development skills, projects and contact information.">
-    <title>Meenakshi | Personal Portfolio</title>
-    <link rel="stylesheet" href="style.css?v=2">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Meenakshi M - Computer Science student interested in full-stack development, programming and software development.">
+<title>Meenakshi M | Developer Portfolio</title>
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-    <header>
-        <h1>Meenakshi<span>.</span></h1>
-        <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-        <nav id="nav-menu">
-            <a href="#home" aria-current="page">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#github-repos">GitHub</a>
-            <a href="#contact">Contact</a>
-        </nav>
-        <button id="theme-toggle">🌙 Dark Mode</button>
-    </header>
-    <main>
-        <section id="home" class="page-section">
-            <div class="home-content">
-                <p class="welcome-text">WELCOME TO MY PORTFOLIO</p>
-                <h2>Hello, I'm <span>Meenakshi</span></h2>
-                <h3>BE Computer Science and Engineering</h3>
-                <p>I am interested in web development and programming. I enjoy learning new technologies and building useful projects.</p>
-                <a href="#projects" class="home-btn">Explore My Work</a>
-                <a href="#contact" class="home-btn secondary-btn">Contact Me</a>
-            </div>
-            <div class="home-image">
-                <img src="images/profile.png" alt="Meenakshi's profile photo">
-            </div>
-        </section>
-        <section id="about" class="page-section" hidden>
-            <h2>About Me</h2>
-            <p>Hello! I am Meenakshi, a BE Computer Science student interested in web development and programming.</p>
-            <p>I enjoy exploring new technologies, improving my technical skills and creating projects that solve real-world problems.</p>
-            <p>I am continuously learning and working towards becoming a skilled software developer.</p>
-        </section>
-        <section id="skills" class="page-section" hidden>
-            <h2>My Skills</h2>
-            <div class="skills-container">
-                <div class="skill-card">HTML</div>
-                <div class="skill-card">CSS</div>
-                <div class="skill-card">JavaScript</div>
-                <div class="skill-card">Java</div>
-                <div class="skill-card">Python</div>
-                <div class="skill-card">C</div>
-                <div class="skill-card">MySQL</div>
-                <div class="skill-card">Git & GitHub</div>
-            </div>
-        </section>
-        <section id="projects" class="page-section" hidden>
-            <h2>My Projects</h2>
-            <div class="filter-buttons">
-                <button class="filter-btn active" data-filter="All">All</button>
-                <button class="filter-btn" data-filter="HTML/CSS">HTML/CSS</button>
-                <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
-            </div>
-            <div class="project-container" id="project-container"></div>
-        </section>
-        <section id="github-repos" class="page-section" hidden>
-            <h2>My GitHub Repositories</h2>
-            <p>Explore some of my projects on GitHub.</p>
-            <div id="repo-container">
-                <p>Loading...</p>
-            </div>
-            <a href="https://github.com/Meenakshi-123593" target="_blank" rel="noopener noreferrer" class="github-btn">Visit My GitHub</a>
-        </section>
-        <section id="contact" class="page-section" hidden>
-            <h2>Get In Touch</h2>
-            <p>Have a question or want to connect? Send me a message!</p>
-            <form id="contact-form" novalidate>
-                <div class="form-group">
-                    <label for="name">Your Name</label>
-                    <input type="text" id="name" name="name" placeholder="Enter your name">
-                    <small class="error-message" id="name-error"></small>
-                </div>
-                <div class="form-group">
-                    <label for="email">Your Email</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email">
-                    <small class="error-message" id="email-error"></small>
-                </div>
-                <div class="form-group">
-                    <label for="message">Your Message</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea>
-                    <small class="error-message" id="message-error"></small>
-                </div>
-                <button type="submit" class="submit-btn">Send Message</button>
-                <p id="form-status" aria-live="polite"></p>
-            </form>
-            <div class="contact-details">
-                <p>Email: meenakshimurali2468@gmail.com</p>
-                <p>GitHub: <a href="https://github.com/Meenakshi-123593" target="_blank" rel="noopener noreferrer">Meenakshi-123593</a></p>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <p>© 2026 Meenakshi. All Rights Reserved.</p>
-    </footer>
-    <script src="script.js?v=2"></script>
+<header class="header">
+<a href="#home" class="logo">Meenakshi<span>.</span></a>
+<button class="menu-btn" id="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav id="nav-menu">
+<a href="#home" aria-current="page">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Achievements</a>
+<a href="#contact">Contact</a>
+</nav>
+<button id="theme-toggle" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+</header>
+<main>
+<section id="home" class="page-section hero">
+<div class="home-content">
+<p class="welcome-text">HELLO, WELCOME TO MY PORTFOLIO</p>
+<h1>I'm <span>Meenakshi M</span></h1>
+<h2>Computer Science Engineering Student</h2>
+<p class="hero-description">Passionate about technology, programming and building meaningful web applications. Currently exploring full-stack development and improving my software development skills.</p>
+<div class="hero-buttons">
+<a href="#projects" class="home-btn">Explore My Work</a>
+<a href="Resume_updated.pdf" class="home-btn secondary-btn" download>Download Resume ↓</a></div>
+<div class="social-links">
+<a href="https://github.com/Meenakshi-123593" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.06c-3.09.67-3.74-1.31-3.74-1.31-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.11.08 1.7 1.14 1.7 1.14.99 1.69 2.6 1.2 3.23.92.1-.72.39-1.2.7-1.48-2.47-.28-5.07-1.24-5.07-5.5 0-1.22.44-2.22 1.14-3-.12-.28-.5-1.42.11-2.96 0 0 .93-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.71.78 1.14 1.78 1.14 3 0 4.27-2.6 5.21-5.08 5.49.4.35.75 1.02.75 2.06V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"/></svg>
+</a>
+<a href="https://www.linkedin.com/in/meenakshi-murali/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM8.02 18.56H5.06V9.02h2.96v9.54ZM6.54 7.72a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12.02 10.84H15.6v-4.64c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.72H9.3V9.02h2.84v1.3h.04c.39-.75 1.36-1.55 2.8-1.55 2.99 0 3.58 1.97 3.58 4.53v5.26Z"/></svg>
+</a>
+</div>
+</div>
+<div class="home-image">
+<div class="image-decoration"></div>
+<img src="images/profile.png" alt="Profile photograph of Meenakshi">
+</div>
+</section>
+<section id="about" class="page-section" hidden>
+<div class="section-heading">
+<p class="section-subtitle">GET TO KNOW ME</p>
+<h2>About <span>Me</span></h2>
+</div>
+<div class="about-content">
+<p>Hello! I'm Meenakshi, a Bachelor of Engineering student in Computer Science and Engineering at Nehru Institute of Technology, Coimbatore.</p>
+<p>I have an interest in software development and full-stack development. I enjoy learning programming concepts, exploring new technologies and creating practical projects.</p>
+<p>My goal is to strengthen my technical knowledge and gain practical experience by working on meaningful software projects.</p>
+<div class="education-card">
+<h3>Education</h3>
+<h4>B.E. Computer Science and Engineering</h4>
+<p>Nehru Institute of Technology, Coimbatore</p>
+<p>2024 – 2028 | CGPA: 8.82/10</p>
+</div>
+</div>
+</section>
+<section id="skills" class="page-section" hidden>
+<div class="section-heading">
+<p class="section-subtitle">WHAT I WORK WITH</p>
+<h2>Technical <span>Skills</span></h2>
+</div>
+<div class="skills-container">
+<div class="skill-card">HTML</div>
+<div class="skill-card">Java</div>
+<div class="skill-card">Python</div>
+<div class="skill-card">C</div>
+</div>
+</section>
+<section id="projects" class="page-section" hidden>
+<div class="section-heading">
+<p class="section-subtitle">WHAT I'VE BUILT</p>
+<h2>Featured <span>Projects</span></h2>
+</div>
+<div class="filter-buttons">
+<button class="filter-btn active" data-filter="All">All</button>
+<button class="filter-btn" data-filter="HTML/CSS">HTML/CSS</button>
+<button class="filter-btn" data-filter="JavaScript">JavaScript</button>
+</div>
+<div class="project-container" id="project-container"></div>
+</section>
+<section id="certifications" class="page-section" hidden>
+<div class="section-heading">
+<p class="section-subtitle">LEARNING AND GROWTH</p>
+<h2>Certifications & <span>Achievements</span></h2>
+</div>
+<div class="certification-list">
+<div class="certification-card">
+<h3>Oracle Cloud Infrastructure</h3>
+<p>2025 Certified Data Science Professional</p>
+</div>
+<div class="certification-card">
+<h3>Oracle Cloud Infrastructure</h3>
+<p>2025 Certified Generative AI Professional</p>
+</div>
+<div class="certification-card">
+<h3>Oracle Cloud Infrastructure</h3>
+<p>2025 Certified AI Foundations Associate</p>
+</div>
+<div class="certification-card">
+<h3>NPTEL</h3>
+<p>Cloud Computing and Distributed Systems – Elite, 72%</p>
+</div>
+<div class="certification-card">
+<h3>NPTEL</h3>
+<p>Social Networks – 56%</p>
+</div>
+<div class="certification-card">
+<h3>NPTEL</h3>
+<p>Renewable Energy and Sustainable Development – Elite + Gold, 91%</p>
+</div>
+</div>
+</section>
+<section id="contact" class="page-section" hidden>
+<div class="section-heading">
+<p class="section-subtitle">LET'S CONNECT</p>
+<h2>Get In <span>Touch</span></h2>
+</div>
+<p class="contact-intro">Have an opportunity or want to connect? Feel free to reach out.</p>
+<form id="contact-form" novalidate>
+<div class="form-group">
+<label for="name">Your Name</label>
+<input type="text" id="name" name="name" placeholder="Enter your name">
+<small class="error-message" id="name-error"></small>
+</div>
+<div class="form-group">
+<label for="email">Your Email</label>
+<input type="email" id="email" name="email" placeholder="Enter your email">
+<small class="error-message" id="email-error"></small>
+</div>
+<div class="form-group">
+<label for="message">Your Message</label>
+<textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea>
+<small class="error-message" id="message-error"></small>
+</div>
+<button type="submit" class="submit-btn">Send Message</button>
+<p id="form-status" aria-live="polite"></p>
+</form>
+<div class="contact-details">
+<a href="mailto:meenakshimurali2468@gmail.com">meenakshimurali2468@gmail.com</a>
+<a href="https://github.com/Meenakshi-123593" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+<a href="https://www.linkedin.com/in/meenakshi-murali/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+</div>
+</section>
+</main>
+<footer>
+<p>Designed & Built by Meenakshi M · © 2026</p>
+</footer>
+<script src="script.js?v=2"></script>
 </body>
 </html>
