@@ -1,59 +1,53 @@
-# Personal Portfolio Website
+Meenakshi M – Personal Portfolio
 
-## About
-Hello! I am Meenakshi, a BE Computer Science and Engineering student interested in web development and programming.
+About
 
-This is my personal portfolio website, developed using HTML, CSS, and JavaScript to showcase my skills, projects, and GitHub repositories.
+Hello! I'm Meenakshi, a Bachelor of Engineering student in Computer Science and Engineering at Nehru Institute of Technology, Coimbatore.
 
-## Live Website
-[Visit My Portfolio](https://meenakshi-123593.github.io/Meenakshi-portfolio/)
+This is my personal portfolio website, created to showcase my skills, projects, education and certifications. It also provides a way to connect with me professionally.
 
-## Technologies Used
+Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
-- GitHub REST API
 - Git and GitHub
-- GitHub Pages
+- GitHub REST API
 
-## Features
-- Responsive design for desktop and mobile devices
-- Mobile-friendly hamburger navigation menu
-- Separate Home, About, Skills, Projects, GitHub, and Contact sections
-- Dynamic project cards generated using JavaScript
-- Project filtering by technology
-- Dynamic display of public GitHub repositories using the GitHub REST API
-- Loading and error messages
-- Dark mode and light mode toggle
-- Saves theme preference using localStorage
+Features
+
+- Responsive portfolio design
+- Home and About sections
+- Technical Skills section
+- Projects with category filtering
+- Achievements and Certifications section
+- Dark mode toggle
 - Contact form with input validation
-- Keyboard navigation and visible focus styles
+- Resume download
+- GitHub and LinkedIn profile links
 
-## My Projects
-1. TraceGuard – Personal Data Footprint Tracker
-2. Blood Donor Finder
-3. Hotel Management System
+Projects
 
-## Project Structure
-- `index.html` – Website structure
-- `style.css` – Styling and responsive layout
-- `script.js` – JavaScript functionality
-- `images/` – Profile image
+Some of the projects showcased in my portfolio:
 
-## What I Learned
-- Creating responsive websites using HTML and CSS
-- Adding interactive features using JavaScript
-- Working with the GitHub REST API
-- Implementing form validation
-- Creating mobile-friendly navigation
-- Using localStorage for theme preferences
-- Deploying a website using GitHub Pages
-- Improving website accessibility
-- ## Screenshot
+- TraceGuard – Personal Data Footprint Tracker
+- Blood Donor Finder
+- Hotel Management System
 
-![My Portfolio](images/portfolio.png)
+Live Website
 
-## Author
-**Meenakshi M**
+[Add your deployed website URL here]
 
-GitHub: [Meenakshi-123593](https://github.com/Meenakshi-123593)
+GitHub Repository
+
+https://github.com/Meenakshi-123593/Meenakshi-portfolio
+
+Contact
+
+- Email: meenakshimurali2468@gmail.com
+- GitHub: https://github.com/Meenakshi-123593
+- LinkedIn: https://www.linkedin.com/in/meenakshi-murali-96819a317/
+
+---
+
+Created by Meenakshi M | 2026
